@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Story - XchangeHours</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;0,800;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            background-color: #f6f4ee;
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: #111111;
+            line-height: 1.65;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 5%;
+            background: #f6f4ee;
+            border-bottom: 1px solid #111111;
+        }
+
+        .nav-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            color: #000000;
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--medium-black);
+            margin-left: 25px;
+            font-size: 0.9rem;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.7;
+        }
+
+        .btn-nav-signin {
+            display: inline-block;
+            background-color: #111111;
+            color: #ffffff !important;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-weight: 500;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: background-color 0.2s;
+        }
+
+        .btn-nav-signin:hover {
+            background-color: #222222;
+            opacity: 1 !important;
+        }
+
+        .story-container {
+            max-width: 680px;
+            margin: 90px auto;
+            padding: 0 25px;
+        }
+
+        .story-header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem; 
+            font-weight: 800;
+            letter-spacing: -1px;
+            color: #111111;
+            margin-top: 5px;
+            margin-bottom: 25px;
+            line-height: 1.15;
+        }
+
+        .story-header .meta-tag {
+            font-size: 0.85rem;
+            color: #25a14f;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .story-body h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #000000;
+            margin-top: 45px;
+            margin-bottom: 15px;
+            letter-spacing: -0.3px;
+        }
+
+        .story-body p {
+            font-size: 1.05rem;
+            color: #333333;
+            margin-bottom: 22px;
+        }
+
+        .concept-quote {
+            border-left: 3px solid #25a14f;
+            padding-left: 20px;
+            margin: 35px 0;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.15rem;
+            color: #222222;
+            line-height: 1.6;
+        }
+        
+        .concept-quote strong {
+            font-family: 'Inter', sans-serif;
+            font-style: normal;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #25a14f;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .site-footer {
+            background-color: transparent;
+            border-top: 1px solid #e6e6e6;
+            font-family: system-ui, -apple-system, sans-serif;
+            color: #333333;
+            padding: 50px 20px 20px 20px;
+            margin-top: 0px;
+        }
+
+        .footer-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 40px;
+            padding-bottom: 30px;
+        }
+
+        .footer-brand {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .footer-logo {
+            font-size: 1.4rem;
+            font-weight: bold;
+            letter-spacing: -0.5px;
+            margin-bottom: 12px;
+            color: #000000;
+        }
+
+        .footer-tagline {
+            font-size: 0.9rem;
+            color: #666666;
+            line-height: 1.5;
+            max-width: 320px;
+        }
+
+        .footer-links-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            min-width: 120px;
+        }
+
+        .footer-links-group h4 {
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin: 0 0 5px 0;
+            color: #000000;
+        }
+
+        .footer-links-group a {
+            font-size: 0.9rem;
+            color: #666666;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .footer-links-group a:hover {
+            color: #25a14f;
+        }
+
+        .footer-bottom {
+            max-width: 1100px;
+            margin: 0 auto;
+            border-top: 1px solid #eeeeee;
+            padding-top: 20px;
+            text-align: center;
+        }
+
+        .footer-bottom p {
+            font-size: 0.85rem;
+            color: #999999;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="home.php" style="text-decoration: none; color: inherit;">
+            <div class="nav-logo">XchangeHours</div>
+        </a>
+        <div class="nav-right">
+            <div class="nav-links">
+                <a href="story.html" style="font-weight: 600;">Our Story</a>
+            </div>
+            <a href="signin.php" class="btn-nav-signin">Sign In/Registration</a>
+        </div>
+    </nav>
+
+    <div class="story-container">
+        
+        <div class="story-header">
+            <span class="meta-tag">Why we built this</span>
+            <h1>An open-source approach to peer learning on campus.</h1>
+        </div>
+
+        <div class="story-body">
+            <p>University life can get heavy fast. On any normal week, you’ll see students drowning in programming assignments, stressing over hard calculus problems, or trying to understand complex database normalization rules. It’s a common struggle.</p>
+
+            <p>But while working on our own code, we noticed a major gap: while one student is completely stuck on a subject, there is almost always another student sitting in the same cafeteria who completely excels at it. The knowledge is already there on campus, but there was no direct way to connect the dots.</p>
+
+            <h3>The Problem with Commercial Options</h3>
+            <p>Traditional bootcamps and private tutors cost a lot of money—money that most university students simply don't have. On the other hand, professors and TAs are often too busy to offer detailed, one-on-one help to everyone. This leaves many of us trying to figure things out alone late at night.</p>
+
+            <h3>Our Solution: Time as a Currency</h3>
+            <p>We created XchangeHours to build a self-sustaining ecosystem where students can trade knowledge without any financial barriers. We decided that the only real currency here should be your time.</p>
+
+            <div class="concept-quote">
+                <strong>How it works</strong>
+                "If you spend 1 hour helping a peer understand basic Python, you earn 1 credit in your balance. You can then use that exact credit to have another student teach you web design or statistics for an hour."
+            </div>
+
+            <p>This decentralized setup ensures that everyone can participate. Everyone is good at something, and everyone has something new they want to pick up.</p>
+
+            <h3>The Big Goal</h3>
+            <p>XchangeHours isn’t just a simple database project for a grade. Our goal is to encourage a collaborative, open culture where students don’t hesitate to share what they know or ask for help when they need it.</p>
+            
+            <p style="font-family: 'Playfair Display', serif; font-size: 1.4rem; font-weight: 700; color: #25a14f; margin-top: 40px; font-style: italic;">Let’s change how we learn, one hour at a time.</p>
+        </div>
+
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="footer-logo">XchangeHours</div>
+                <p class="footer-tagline">Empowering students to trade skills, share knowledge, and learn together organically.</p>
+            </div>
+            
+            <div class="footer-links-group">
+                <h4>Platform</h4>
+                <a href="home.php">Home</a>
+                <a href="#">Our Story</a>
+                <a href="signin.php">Registration</a>
+            </div>
+
+            <div class="footer-links-group">
+                <h4>Community</h4>
+                <a href="#">Guidelines</a>
+                <a href="#">FAQs</a>
+                <a href="#">Support</a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+             <p>&copy; 2026 XchangeHours. All rights reserved. Designed by Noorulain Ahmed for Peer Learning.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
